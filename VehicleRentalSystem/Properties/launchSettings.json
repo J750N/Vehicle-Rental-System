@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "VehicleRentalSystem": {
+      "commandName": "Project",
+      "commandLineArgs": "--admin admin admin123 /list-cars\r\n"
+    }
+  }
+}
